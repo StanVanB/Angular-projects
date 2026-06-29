@@ -1,0 +1,11 @@
+<h2>Stationery Products Sold:</h2>
+
+@if (productsList.length > 0) {
+  <ul>
+    @for (product of productsList; track product.id) {
+      <li>{{ product.type }}</li>
+    }
+  </ul>
+} @else {
+  <p>No products available.</p>
+}
